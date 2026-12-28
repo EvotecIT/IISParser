@@ -41,7 +41,7 @@ This project is inspired by the discontinued [IISLogParser](https://github.com/K
 - Fully implemented in **C#**
 - Provides **native PowerShell cmdlets**
 - **No external dependencies**
-- Cross-platform (Windows, Linux, macOS with PowerShell 7+)
+- Cross-platform (Windows, Linux, macOS with PowerShell 7.6+)
 
 Originally, **IISLogParser** handled IIS log parsing. After it was discontinued, IISParser continues the concept as a self-contained modern implementation.
 
